@@ -1,6 +1,21 @@
 {
   "data": [
     {
+      "id": "20261231_rxgw2m0u1",
+      "timestamp": "2026-12-31 05:33:45",
+      "date": "2026-12-31",
+      "title": "再见，2026！",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C&form=hpcapt&mkt=zh-cn",
+      "urlbase": "/th?id=OHR.LondonNYE_ZH-CN5407461757",
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg",
+      "startdate": "20261230",
+      "enddate": "20261231",
+      "fullstartdate": "202612301600",
+      "hsh": "89f5bba973f569702db9a28d0189ec5c",
+      "localPath": "/wallpapers/2026-12-31____2026_.jpg"
+    },
+    {
       "id": "20261230_npnkm4spz",
       "timestamp": "2026-12-30 05:31:18",
       "date": "2026-12-30",
@@ -5587,6 +5602,6 @@
       "localPath": "/wallpapers/2025-12-23_____________.jpg"
     }
   ],
-  "count": 372,
+  "count": 373,
   "status": "success"
 }
